@@ -1,0 +1,19 @@
+[theme]
+base = "light"
+primaryColor = "#7C3AED"
+backgroundColor = "#FAF5FF"
+secondaryBackgroundColor = "#F1EBFD"
+textColor = "#1E1B4B"
+# Polices du design system (Fira Sans / Fira Code), chargées depuis Google Fonts.
+# Sans connexion Internet, Streamlit utilise automatiquement la police système.
+font = "Fira Sans:https://fonts.googleapis.com/css2?family=Fira+Sans:wght@400;500;600;700&display=swap"
+codeFont = "Fira Code:https://fonts.googleapis.com/css2?family=Fira+Code:wght@400;500&display=swap"
+borderColor = "#DDD6FE"
+baseRadius = "10px"
+
+[server]
+headless = false
+runOnSave = true
+
+[browser]
+gatherUsageStats = false
